@@ -2,7 +2,7 @@
 title: "Home-screen widgets (Android)"
 summary: "Put RightNow on your Android home screen: today's capacity, the task to do now, and ticking tasks off without opening the app."
 order: 5
-last_reviewed: 2026-10-23
+last_reviewed: 2026-11-30
 ---
 
 RightNow has a set of widgets for Android home screens. There aren't any for iPhone yet.
@@ -21,7 +21,7 @@ After installing an update that adds widgets, open RightNow once before you use 
 
 **Capacity bar.** A strip with today's capacity bar, how much is free (for example "1h 25m free" or "35m over") and how many tasks are left. The bar is the same as the one in the app: a block for each task, with calendar time as one block at the start. If more is planned than fits, the bar squeezes everything in, a dashed line marks your capacity, and the part past it is red. Make it a little taller to also see what's planned and when your work day ends.
 
-**Over by.** What you've planned set against the time left before your work day ends. The big number is how much you have to spare, or how far over you are. Underneath it says what's planned, how long is left, and when the day ends. It needs working hours set; with a fixed capacity it compares against that instead.
+**Over by.** What you've planned set against the time left before your work day ends. The big number is how much you have to spare, or how far over you are. Underneath it says what's planned, how long is left, and when the day ends. It needs a finish time for the day, set in **Settings > Your day**. On a day off it compares against a fixed capacity instead.
 
 **Right now.** The task to do now: your active task, or the top of Today. Tap the checkbox to complete it and the next one takes its place. Make it taller to see the capacity bar too.
 
@@ -35,7 +35,7 @@ After installing an update that adds widgets, open RightNow once before you use 
 
 **Next gap.** Your next calendar event, how long until it starts, and the first task on Today that fits in the free time before it. During an event it shows when it ends. With no events left it uses the time until your work day ends. Tap the checkbox to complete the task.
 
-**Day ends in.** A live countdown to the end of your work day, with what's free and the capacity bar. It needs working hours set.
+**Day ends in.** A live countdown to the end of your work day, with what's free and the capacity bar. It needs a finish time for the day, set in **Settings > Your day**.
 
 **Done today.** How many tasks you've finished today and how long they took, with a bar of done against still to do.
 
@@ -59,7 +59,7 @@ There's no undo on the widget. For a one-off task, open Today, swipe right on th
 
 ## After your work day ends
 
-Once your work day is over, the capacity widgets switch to tomorrow: the capacity bars and Over by show tomorrow's figures, and Next gap and Day ends in say your work day's over. The task lists stay on today until midnight.
+Once your work day is over, the capacity widgets switch to tomorrow: the capacity bars and Over by show what's planned for tomorrow and when it finishes, and Next gap and Day ends in say your work day's over. The task lists stay on today until midnight.
 
 ## Keeping up to date
 

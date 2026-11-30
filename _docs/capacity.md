@@ -2,7 +2,7 @@
 title: "Capacity and time blocking"
 summary: "What capacity is, how RightNow works it out, how to read the capacity bar, and how it fits with time blocking."
 order: 0
-last_reviewed: 2026-11-16
+last_reviewed: 2026-11-30
 ---
 
 RightNow is built on one idea: a day only holds so much. Your capacity is the time you have for tasks today. You plan up to it, not past it.
@@ -17,10 +17,18 @@ That only works if your tasks have honest durations. A task left at the default 
 
 ## How your capacity is worked out
 
-Both settings live in **Settings > Planning > Daily Capacity**.
+The time you have is the time left until your day finishes. At 2pm with a 5:30pm finish, that's three and a half hours, whatever you had planned that morning.
 
-- **Working hours** sets when each day of the week starts and finishes, or marks it as **Not a working day**. On a working day, the time you have is the time left until your working hours finish. At 2pm with a 5:30pm finish, that's three and a half hours, whatever you had planned that morning.
-- **Default Daily Capacity** is a fixed number of minutes. RightNow uses it on days that aren't working days. Edit it there, or tap one of the **Capacity Presets**.
+You set when your day finishes in **Settings > Your day**:
+
+- **Every day** is the finish time for every day of the week. Change it and every day that follows it moves too.
+- Under **Usual week**, tap any day to give it its own finish time. **Set weekdays** and **Set weekend** change several days at once. To put a day back, open its **⋮** menu and choose **Use every-day time**.
+- **Make it a day off** in a day's **⋮** menu turns the countdown off for that day.
+- Under **Today and other dates**, tap **Today** to change just today, or **Add a date** for a particular day ahead, like a half day next Friday. Remove a date from its **⋮** menu.
+
+You can also change just today from the capacity bar: tap **⋮** and choose **Change today's finish**. **Your day settings** in the same menu takes you to the full screen.
+
+On a computer the time picker opens with boxes to type the hour and minute. On a phone it opens on the clock. Setting 00:00 means midnight at the end of the day.
 
 Be realistic about what counts. If you're at work for eight hours but spend two in meetings and one on email, you have nearer five hours for tasks. Connect your calendar and the meetings can be taken off for you (see below).
 
