@@ -2,7 +2,7 @@
 title: "Tasks"
 summary: "Add, edit, complete, move and delete tasks, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-11-10
+last_reviewed: 2026-12-01
 ---
 
 ## Add a task
@@ -57,7 +57,7 @@ Swipe right and tap **Complete**. To undo, tap **UNDO** on the snackbar, or swip
 
 ### In focus mode
 
-On Today, tap a task to expand it, then tap **Focus**. When you've finished, tap the tick at the top of the screen. RightNow shows the next task on Today, in the same order as your list:
+On Today, tap a task to expand it, then tap **Focus**. When you've finished, tap **Complete task** at the bottom of the screen. RightNow shows the next task on Today, in the same order as your list:
 
 - Tap the task, or **Start**, to go straight into focus mode on it.
 - Tap **Take a break** to go back to Today.
@@ -67,7 +67,7 @@ If there's nothing left on Today, you'll see **Back to Today** instead.
 ## Move a task between Today and the Inbox
 
 - **On Today:** swipe left and tap **All Tasks** to send it back to the Inbox.
-- **On Today, not today after all:** swipe left and tap **Tomorrow**. It moves to tomorrow's Today list. (A repeating task shows **Skip** here instead, see [Repeating tasks]({{ '/docs/repeating-tasks/' | relative_url }}).)
+- **On Today, not today after all:** swipe left and tap **Tomorrow**. It moves to tomorrow's Today list. (A repeating task shows **Skip** here instead, see [Repeating tasks]({{ '/docs/repeating-tasks/' | relative_url }}).) Or tap the task to expand it and tap **Tomorrow**, which moves any task, repeating ones included.
 - **In the Inbox:** swipe left and tap **Today** to plan it for today. If it doesn't fit in your capacity, the app tells you.
 
 Either way, the snackbar has an **UNDO**.
