@@ -27,16 +27,16 @@ You can type these straight into the title. They're taken out of the title once 
 | `tomorrow`, `today`, `next week`, `monday`, `next friday`, `in 3 days` | That date |
 | `/today`, `/tomorrow`, `/inbox` | Put it straight there |
 | `30 minutes`, `30 mins`, `2 hours`, `1.5 hours`, `for 2 hrs` | That duration |
-| `now`, `asap`, `critical`, `!!!` | Now priority |
-| `high`, `high priority`, `very urgent` | High priority |
-| `medium`, `urgent`, `important`, `!!` | Medium priority |
-| `low`, `not urgent` | Low priority |
-| `someday`, `maybe`, `optional` | Someday priority |
+| `!now`, `!asap`, `!!!` | Now priority |
+| `!high` | High priority |
+| `!medium`, `!med`, `!!` | Medium priority |
+| `!low` | Low priority |
+| `!someday` | Someday priority |
 | `#work` | Adds your existing Work tag |
 
 Short forms like `30m` or `1h` aren't read from the title, so use the duration chips for those. Times of day aren't read either.
 
-Priority words are matched as whole words anywhere in the title, so "Call mum now" will come out as a Now task called "Call mum". If that happens, change the priority in the options row before you press Enter.
+Priority needs the `!`, so "Call mum now" stays exactly as you typed it, and "Call mum !now" is a Now task called "Call mum".
 
 A `#tag` only adds a tag you already have. It won't create a new one. See [Tags]({{ '/docs/tags/' | relative_url }}).
 
