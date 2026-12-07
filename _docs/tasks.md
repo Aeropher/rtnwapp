@@ -2,7 +2,7 @@
 title: "Tasks"
 summary: "Add, edit, complete, move and delete tasks, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-12-06
+last_reviewed: 2026-12-07
 ---
 
 ## Add a task
@@ -57,9 +57,9 @@ Swipe right and tap **Complete**. To undo, tap **UNDO** on the snackbar, or swip
 
 ### In focus mode
 
-On Today, tap a task to expand it, then tap **Focus**. The screen turns a calm violet so you know you're focusing. A column down the left fills up gently, like water rising, over the time you estimated, moving on once a minute, and your subtasks sit beside it. Under the task's title is the time you've spent, such as `7m of 20m`. If you keep going past the estimate, the column stays full and the line shows the extra time instead, such as `20m estimate + 3m`, and a **+15m** button appears to add 15 minutes to your estimate. RightNow never changes the estimate for you, so you can see how long things took against what you expected.
+On Today, tap a task to expand it, then tap **Focus**. The screen turns a calm violet so you know you're focusing. A column down the left fills up gently, like water rising, over the time you estimated, moving on once a minute, and your subtasks sit beside it. Under the task's title is the time you've spent, such as `7m of 20m`. If you keep going past the estimate, the column stays full and the line shows the extra time instead, such as `20m estimate + 3m`. When the column fills, an **Over estimate** label appears beside the task's other details and fades gently in and out, and the column pulses a few times, then splits into three parts: tap **+30** at the top, **+15** in the middle or **+5** at the bottom to add that many minutes to your estimate, and the water drops back down and the label goes away. RightNow never changes the estimate for you, so you can see how long things took against what you expected.
 
-To stop for a while, tap the back arrow. The time you've spent is kept, and the timer carries on from there next time you tap **Focus** on that task.
+To take a short break, tap the pause button at the bottom, and tap it again to carry on. To stop for a while, tap the back arrow. The time you've spent is kept, and the timer carries on from there next time you tap **Focus** on that task.
 
 When you've finished, tap **Complete task** at the bottom of the screen. RightNow shows the next task on Today, in the same order as your list:
 
