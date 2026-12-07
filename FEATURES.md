@@ -34,6 +34,7 @@ RightNow is a time-blocking app with a place to park everything else. You plan e
 - **Web Application**: Full-featured web app at https://rtnw.app
 - **Android App**: In testing
 - **iOS App**: Live on the App Store (iPhone and iPad): https://apps.apple.com/gb/app/id6747011987
+- **Windows App**: Live on the Microsoft Store, listed as "rtnw": https://apps.microsoft.com/detail/9MV8KT7D0ZC0 (no push notifications or crash reporting on Windows; reminders set by the app still show as Windows notifications)
 - **Offline First**: Works without an internet connection; no account needed to start
 
 ### ☁️ Premium: Cloud Sync
@@ -67,5 +68,6 @@ Unlike traditional to-do apps that encourage endless task lists, RightNow helps 
 - **Web**: Available now at https://rtnw.app
 - **Android**: In testing
 - **iOS**: Live on the App Store since 13 October 2026 (every region except China mainland)
+- **Windows**: Live on the Microsoft Store since December 2026, listed as "rtnw"
 
 For feature requests or bug reports, please use our [GitHub Issues](https://github.com/aeropher/rtnwapp/issues).

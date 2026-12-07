@@ -113,7 +113,7 @@ h1 .grad { background: linear-gradient(120deg, var(--green-l), var(--orange)); -
 .cta { display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* Hero platform buttons: one per place the app runs, all equally findable. */
-.platforms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.platforms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .platform { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 14px; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--border); transition: transform .15s, background .2s, box-shadow .2s; }
 .platform:hover { transform: translateY(-2px); background: var(--surface-hi); }
 .platform svg { width: 26px; height: 26px; flex: 0 0 auto; }
