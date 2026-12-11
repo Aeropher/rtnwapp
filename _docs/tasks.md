@@ -1,8 +1,8 @@
 ---
 title: "Tasks"
-summary: "Add, edit, complete, move and delete tasks, including the shortcuts quick-add understands."
+summary: "Add, edit, complete, move and delete tasks and reminders, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-12-07
+last_reviewed: 2026-12-11
 ---
 
 ## Add a task
@@ -15,6 +15,7 @@ As soon as you start typing, a row of options opens under the bar:
 - **Priority:** Someday, Low, Medium, High, Now
 - **Duration:** 5m, 15m, 30m, 45m, 1h, 1h30m
 - **Repeat:** see [Repeating tasks]({{ '/docs/repeating-tasks/' | relative_url }})
+- **Reminder:** makes it a reminder instead of a task, see [Reminders](#reminders)
 
 If you tap an option, it wins over anything quick-add worked out from your typing. If you don't, your defaults apply: 30 minutes, Low priority.
 
@@ -45,7 +46,7 @@ A `#tag` only adds a tag you already have. It won't create a new one. See [Tags]
 - **Inbox:** tap the task.
 - **Today:** tap the task to expand it, then tap **Edit**.
 
-The editor has the title, description, duration, priority (Someday, Low, Medium, High, Now), tags, when it's planned for, repeat, **Keep in Today until done**, notifications (once it has a due time), subtasks and linked tasks.
+The editor has a **Task** / **Reminder** switch at the top, then the title, description, duration, priority (Someday, Low, Medium, High, Now), tags, when it's planned for, repeat, **Keep in Today until done**, notifications (once it has a due time), subtasks and linked tasks.
 
 Changes save when you leave the title or description field, and when you tap **Save** or close the editor. The title can't be empty.
 
@@ -67,6 +68,23 @@ When you've finished, tap **Complete task** at the bottom of the screen. RightNo
 - Tap **Take a break** to go back to Today.
 
 If there's nothing left on Today, you'll see **Back to Today** instead.
+
+## Reminders
+
+Some things aren't jobs to do. A show you want to get back to, a book to pick up, a film someone recommended. A reminder keeps them in RightNow without treating them as work.
+
+A reminder:
+
+- has a star instead of a checkbox
+- has no duration and never uses up any of your [capacity]({{ '/docs/capacity/' | relative_url }})
+- isn't counted in your stats, streaks or achievements
+- is never picked as the next task in focus mode, and doesn't come up in the refine games
+
+To make one, tap **Reminder** in the options row while you type, or switch an existing task to **Reminder** at the top of the editor. Switch it back to **Task** the same way.
+
+When you're done with it, tap the star, or swipe right and tap **Dismiss**. A one-off reminder goes away. A repeating one comes back on its schedule like any [repeating task]({{ '/docs/repeating-tasks/' | relative_url }}), so a show with a new episode every week can repeat weekly.
+
+Reminders left in the Inbox come up now and then: each day, one of them appears on Today under the capacity bar. Tap **Add to Today** to put it on today's list, or the cross to leave it for today. Tomorrow it'll be a different one.
 
 ## Move a task between Today and the Inbox
 
