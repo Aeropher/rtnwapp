@@ -2,7 +2,7 @@
 title: "Tasks"
 summary: "Add, edit, complete, move and delete tasks and reminders, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-12-11
+last_reviewed: 2026-12-12
 ---
 
 ## Add a task
@@ -82,7 +82,11 @@ A reminder:
 
 To make one, tap **Reminder** in the options row while you type, or switch an existing task to **Reminder** at the top of the editor. Switch it back to **Task** the same way.
 
+While **Reminder** is on, a row of times appears too: **Tonight**, **Friday evening**, **Saturday morning** and **Next weekend**. Tap one and the reminder goes on that day's Today list, with an alert at 7pm for an evening or 9am for a morning. **Next weekend** means Saturday of next week. Tap the same chip again to undo it, or tap **Inbox**, **Today** or **Tomorrow** to pick a day with no alert. Only the times still ahead of you are shown, so **Tonight** is gone after 7pm.
+
 When you're done with it, tap the star, or swipe right and tap **Dismiss**. A one-off reminder goes away. A repeating one comes back on its schedule like any [repeating task]({{ '/docs/repeating-tasks/' | relative_url }}), so a show with a new episode every week can repeat weekly.
+
+One-off reminders you've dismissed are kept under **Done reminders** at the bottom of the Inbox, most recent first. Tap the heading to open it. To bring one back, swipe right and tap **Undo**.
 
 Reminders left in the Inbox come up now and then: each day, one of them appears on Today under the capacity bar. Tap **Add to Today** to put it on today's list, or the cross to leave it for today. Tomorrow it'll be a different one.
 
