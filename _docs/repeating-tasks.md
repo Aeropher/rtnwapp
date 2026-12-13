@@ -2,7 +2,7 @@
 title: "Repeating tasks"
 summary: "Make a task repeat, what happens when you finish or miss one, skipping one occurrence, and stopping or deleting a series."
 order: 2
-last_reviewed: 2026-11-09
+last_reviewed: 2026-12-13
 ---
 
 A repeating task is one task that moves itself on each time. It doesn't make a pile of copies.
@@ -57,10 +57,10 @@ Open the editor, tap the repeat line, choose **Never**, then **Done**. It become
 
 ## Take it off Today for today
 
-On Today, swipe left and tap **All Tasks**. The task stays off Today for the rest of the day and gets a later due date. The snackbar says when it's next due (for example "Moved to tomorrow").
+On Today, swipe left and tap **Inbox**. The task stays off Today for the rest of the day and gets a later due date. The snackbar says when it's next due (for example "Moved to tomorrow").
 
 ## Streaks
 
-Once you've done a repeating task at least twice in a row, the editor shows a line like "🔥 3 in a row · done 12 times", and the task gets a 🔥 chip in your lists. **Profile → Statistics** has a **Repeating tasks** card.
+Once you've done a repeating task at least twice in a row, the editor shows a line like "🔥 3 in a row · done 12 times", and the task gets a 🔥 chip in your lists. **Profile → Statistics** has a **Repeating tasks** card. Repeating reminders are counted on the **Reminders** card instead.
 
 To hide the chips on task rows, turn off **Repeat Streaks on Tasks** in Appearance settings. Streaks still show in the editor and in Statistics.
