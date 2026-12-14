@@ -2,8 +2,14 @@
 title: "Tasks"
 summary: "Add, edit, complete, move and delete tasks and reminders, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-14
 ---
+
+## Your first task
+
+The first time you open RightNow, after the short intro, it asks: **What's one thing you want to do right now?** Type it and tap **Focus**. It goes on **Today** and opens straight into focus mode. Tap **Look around first** if you'd rather start with an empty Today.
+
+On Today, the task at the top of your list, the one to focus on now, has a soft glow. A meeting that's already under way glows instead while it's on.
 
 ## Add a task
 
@@ -62,9 +68,13 @@ On Today, tap a task to expand it, then tap **Focus**. The screen turns a calm v
 
 To take a short break, tap the pause button at the bottom, and tap it again to carry on. To stop for a while, tap the back arrow. The time you've spent is kept, and the timer carries on from there next time you tap **Focus** on that task.
 
-When you've finished, tap **Complete task** at the bottom of the screen. RightNow shows the next task on Today, in the same order as your list:
+When you've finished, tap **Complete task** at the bottom of the screen. RightNow shows how it went: the time you **Estimated**, the time it **Actually** took, and how many subtasks you ticked off.
 
-- Tap the task, or **Start**, to go straight into focus mode on it.
+If the rest of Today no longer fits in the time you have left, an **Adapt your day** box lists the tasks that won't fit, all ticked. Untick any you want to keep today, then tap **Move to tomorrow**. Tasks set to **Now** priority and repeating tasks are never listed; you decide about those yourself.
+
+Below that is the next task on Today, in the same order as your list:
+
+- Tap the task, or **Focus**, to go straight into focus mode on it.
 - Tap **Take a break** to go back to Today.
 
 If there's nothing left on Today, you'll see **Back to Today** instead.
