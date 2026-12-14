@@ -56,7 +56,7 @@ The editor has a **Task** / **Reminder** switch at the top, then the title, desc
 
 Changes save when you leave the title or description field, and when you tap **Save** or close the editor. The title can't be empty.
 
-**Duplicate** at the bottom of the editor makes a copy of the task as it currently stands in the editor.
+To copy a task, tap **⋮** at the bottom of the editor, then **Duplicate**. The copy is the task as it currently stands in the editor, repeat schedule included. Made one by mistake? Tap **Undo** on the message that appears.
 
 ## Complete a task
 

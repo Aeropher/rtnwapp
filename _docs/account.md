@@ -2,7 +2,7 @@
 title: "Your account and data"
 summary: "Using RightNow without an account, creating one, signing in and out, exporting your data and deleting your account."
 order: 4
-last_reviewed: 2026-10-21
+last_reviewed: 2026-12-14
 ---
 
 ## Without an account
@@ -17,9 +17,15 @@ Accounts use an email address and password.
 - **Sign in:** enter your email and password and tap **Sign In**. If you've forgotten it, tap **Forgot password?**.
 - **Not now:** tap **Skip for now** to carry on as a guest.
 
+## Sync between devices
+
+With a free account, your tasks sync when you open RightNow and when you come back to it. To sync straight away, pull down on Today, or tap **Sync now** under **Settings → Account → Sync**, which also says when it last synced.
+
+Free sync between devices has a limited number of places. If they have all gone, the first device you used keeps working as normal, and a new device only shows tasks added on it. Settings and a note on Today will tell you if that has happened.
+
 ## Premium
 
-Premium adds cloud sync, so your tasks stay in step across your devices. Upgrade from **Account Settings → Subscription**. On the web, payment goes through Stripe; on a phone, through the App Store or Google Play.
+Premium syncs instantly, so a change on one device shows on the others straight away, on as many devices as you like. Upgrade from **Account Settings → Subscription**. On the web, payment goes through Stripe; on a phone, through the App Store or Google Play.
 
 ## Sign out
 
