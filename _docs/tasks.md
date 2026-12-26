@@ -2,7 +2,7 @@
 title: "Tasks"
 summary: "Add, edit, complete, move and delete tasks and reminders, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-12-14
+last_reviewed: 2026-12-26
 ---
 
 ## Your first task
@@ -88,7 +88,7 @@ A reminder:
 - has a star instead of a checkbox
 - has no duration and never uses up any of your [capacity]({{ '/docs/capacity/' | relative_url }})
 - isn't counted in your task stats, streaks or achievements. Reminders have a card of their own in **Profile → Statistics**: how many you've done this week, this month and all time, and how many are waiting in the Inbox. Every occurrence of a repeating reminder counts.
-- is never picked as the next task in focus mode, and doesn't come up in the refine games
+- is never picked as the next task in focus mode, and doesn't come up in Sort
 
 To make one, tap **Reminder** in the options row while you type, or switch an existing task to **Reminder** at the top of the editor. Switch it back to **Task** the same way.
 
@@ -110,13 +110,29 @@ A reminder on Today moves like a task (below). Sending a reminder back to the **
 
 Either way, the snackbar has an **UNDO**.
 
+## Sort your Inbox
+
+When tasks in your Inbox need a decision, a card at the top offers to sort them. Tap **Start** and RightNow shows them one at a time, up to ten in a round. You can also open it from the **Refine** button in the Inbox's toolbar.
+
+Each card says why it's there: you wanted to do it yesterday, it has carried over several times, it hasn't been touched for a month, it's still on the usual 30 minutes, or its title might be hard to start from.
+
+- **Swipe right**, or tap the green button, to do what the button says, such as **Do it today**, **30m is right** or **Move to Someday**.
+- **Swipe left**, or tap **Not now**, to leave the task as it is.
+- Change the title, time, priority or tags on the card and the green button saves the changes instead.
+- **Today**, **Someday** and **Delete** are underneath, and **Split in two** is on the card for longer tasks.
+- **Undo** brings back the last card, even after a delete, for as long as you're in Sort.
+
+Once you've said a time or title is right, Sort doesn't ask about it again.
+
+If all you want is to carry yesterday's tasks over, tap **Add to today** on the same card (with several, it shows how many, such as **Add 3 to today**). The cross hides the card until tomorrow.
+
 ## Delete a task
 
 - **Swipe:** swipe left and tap **Delete**.
 - **Editor:** tap **Delete** at the bottom.
 - **Several at once:** long-press a task to start selecting, tap the others, then tap **Delete**.
 
-You get about four seconds to tap **UNDO**. After that the task is gone, and there's no bin to restore it from.
+When you delete from a list or the editor, you get about four seconds to tap **UNDO**. After that the task is gone, and there's no bin to restore it from.
 
 For a repeating task, swipe and editor delete ask whether you mean this one or the whole series. See [Repeating tasks]({{ '/docs/repeating-tasks/' | relative_url }}). Selecting several and deleting them deletes each one's whole series without asking.
 

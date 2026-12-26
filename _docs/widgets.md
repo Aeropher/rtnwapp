@@ -2,7 +2,7 @@
 title: "Home-screen widgets (Android)"
 summary: "Put RightNow on your Android home screen: today's capacity, the task to do now, and ticking tasks off without opening the app."
 order: 5
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-26
 ---
 
 RightNow has a set of widgets for Android home screens. There aren't any for iPhone yet.
@@ -23,9 +23,9 @@ After installing an update that adds widgets, open RightNow once before you use 
 
 **Over by.** What you've planned set against the time left before your work day ends. The big number is how much you have to spare, or how far over you are. Underneath it says what's planned, how long is left, and when the day ends. It needs a finish time for the day, set in **Settings > Your day**. On a day off it compares against a fixed capacity instead.
 
-**Right now.** The task to do now: your active task, or the top of Today. Tap the checkbox to complete it and the next one takes its place. Make it taller to see the capacity bar too.
+**Right now.** The task to do now: your active task, or the top of Today. Tap the checkbox to complete it and the next one takes its place. Reminders never show here. A calendar event does if you've set it to count towards your capacity: while it's on, and as the next thing once your tasks are done. Make it taller to see the capacity bar too.
 
-**Right now + day.** Right now with more around it: the task to do now, how many more are pending today, and the capacity bar.
+**Right now + day.** Right now with more around it: the same task or event, how many more are pending today, and the capacity bar.
 
 **Today.** Today's tasks with checkboxes, under the capacity bar. Tap **+** to add a task.
 
@@ -41,11 +41,7 @@ After installing an update that adds widgets, open RightNow once before you use 
 
 **Streaks.** Your repeating tasks, with a square for each of the last 7 days (14 if you make it wide), filled on the days you did them. The number at the end is the current streak.
 
-**Tidy up.** How many tasks haven't been touched for a month, with a button that starts a **Keep or Delete** round.
-
-**Games.** Every refinement game, one tap each. **Duplicates** only appears when RightNow has found some.
-
-There's also a small widget for each game on its own: Mixed Deck, This or That, Keep or Delete, Duration Game, Make it Doable, Priority Game and Duplicate Finder.
+**Tidy up.** How many tasks haven't been touched for a month.
 
 Tapping anywhere else on a widget opens Today.
 
