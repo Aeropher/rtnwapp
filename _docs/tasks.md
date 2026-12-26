@@ -88,7 +88,7 @@ A reminder:
 - has a star instead of a checkbox
 - has no duration and never uses up any of your [capacity]({{ '/docs/capacity/' | relative_url }})
 - isn't counted in your task stats, streaks or achievements. Reminders have a card of their own in **Profile → Statistics**: how many you've done this week, this month and all time, and how many are waiting in the Inbox. Every occurrence of a repeating reminder counts.
-- is never picked as the next task in focus mode, and doesn't come up in Sort
+- is never picked as the next task in focus mode, and doesn't come up in Task Tidy
 
 To make one, tap **Reminder** in the options row while you type, or switch an existing task to **Reminder** at the top of the editor. Switch it back to **Task** the same way.
 
@@ -110,9 +110,9 @@ A reminder on Today moves like a task (below). Sending a reminder back to the **
 
 Either way, the snackbar has an **UNDO**.
 
-## Sort your Inbox
+## Tidy your Inbox
 
-When tasks in your Inbox need a decision, a card at the top offers to sort them. Tap **Start** and RightNow shows them one at a time, up to ten in a round. You can also open it from the **Refine** button in the Inbox's toolbar.
+When tasks in your Inbox need a decision, a card at the top offers to help you tidy them. Tap **Start** to open **Task Tidy**, which shows them one at a time, up to ten in a round. You can also open it from the **Refine** button in the Inbox's toolbar.
 
 Each card says why it's there: you wanted to do it yesterday, it has carried over several times, it hasn't been touched for a month, it's still on the usual 30 minutes, or its title might be hard to start from.
 
@@ -121,11 +121,19 @@ Each card says why it's there: you wanted to do it yesterday, it has carried ove
 - Change the title, time, priority or tags on the card and the green button saves the changes instead.
 - Already done it? Tap **Complete**. A repeating task moves to its next date.
 - **Today**, **Someday** and **Delete** are underneath, and **Split in two** is on the card for longer tasks.
-- **Undo** brings back the last card, even after a delete, for as long as you're in Sort.
+- **Undo**, at the top right, brings back the last card, even after a delete, for as long as you're in Task Tidy.
 
-Once you've said a time or title is right, Sort doesn't ask about it again.
+Once you've said a time or title is right, Task Tidy doesn't ask about it again.
 
 If all you want is to carry yesterday's tasks over, tap **Add to today** on the same card (with several, it shows how many, such as **Add 3 to today**). The cross hides the card until tomorrow.
+
+## Find duplicates
+
+When two of your open tasks look like the same thing, **Duplicate Finder** appears under the **Refine** button in the Inbox's toolbar. It compares names and descriptions, and allows for typos and different wording, so **Book dentist** and **Call the dentist** are a match.
+
+- **Same task:** tap the match, then tap the one to keep. The other one's tags, steps and earliest due date move into it, then it's deleted.
+- **Different tasks:** tap **Not a Duplicate**. That device won't ask about them again.
+- **Not sure:** tap **Skip**.
 
 ## Delete a task
 
