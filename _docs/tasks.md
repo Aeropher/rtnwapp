@@ -117,8 +117,9 @@ When tasks in your Inbox need a decision, a card at the top offers to sort them.
 Each card says why it's there: you wanted to do it yesterday, it has carried over several times, it hasn't been touched for a month, it's still on the usual 30 minutes, or its title might be hard to start from.
 
 - **Swipe right**, or tap the green button, to do what the button says, such as **Do it today**, **30m is right** or **Move to Someday**.
-- **Swipe left**, or tap **Not now**, to leave the task as it is.
+- **Swipe left**, or tap **Skip**, to leave the task as it is.
 - Change the title, time, priority or tags on the card and the green button saves the changes instead.
+- Already done it? Tap **Complete**. A repeating task moves to its next date.
 - **Today**, **Someday** and **Delete** are underneath, and **Split in two** is on the card for longer tasks.
 - **Undo** brings back the last card, even after a delete, for as long as you're in Sort.
 

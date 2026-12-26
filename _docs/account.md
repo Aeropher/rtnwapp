@@ -2,7 +2,7 @@
 title: "Your account and data"
 summary: "Using RightNow without an account, creating one, signing in and out, exporting your data and deleting your account."
 order: 4
-last_reviewed: 2026-12-14
+last_reviewed: 2026-12-26
 ---
 
 ## Without an account
@@ -19,7 +19,7 @@ Accounts use an email address and password.
 
 ## Sync between devices
 
-With a free account, your tasks sync when you open RightNow and when you come back to it. To sync straight away, pull down on Today, or tap **Sync now** under **Settings → Account → Sync**, which also says when it last synced.
+With a free account, your tasks sync when you open RightNow and when you come back to it. To sync straight away, pull down on Today, or tap **Sync now** under **Settings → Account → Sync**, which also says when it last synced. On a Windows computer, changes arrive by themselves, so there is no **Sync now** button.
 
 Free sync between devices has a limited number of places. If they have all gone, the first device you used keeps working as normal, and a new device only shows tasks added on it. Settings and a note on Today will tell you if that has happened.
 

@@ -1,8 +1,8 @@
 ---
 title: "Tags"
-summary: "Create tags, add them to tasks and take them off again."
+summary: "Create tags, add them to tasks, and rename or delete them."
 order: 3
-last_reviewed: 2026-10-21
+last_reviewed: 2026-12-26
 ---
 
 You start with a set of tags: 💼 Work, 🏠 Home, 🧹 Chore, 💪 Health, 🛒 Errands, 💰 Money, 👪 Family and 🎉 Fun.
@@ -27,6 +27,14 @@ Typing `#something` for a tag you don't have yet won't create it. It's quietly l
 ## Take a tag off a task
 
 In the editor, tap the **×** on the tag's chip.
+
+## Rename, recolour or delete a tag
+
+Go to **Settings > Tags** to see every tag you have.
+
+- Tap a tag to change its name, description or colour. Tasks that use it update too.
+- Tap the bin next to a tag to delete it. You'll see how many tasks it'll come off first. The tasks themselves stay.
+- Tap **New tag** to add one.
 
 ## Repeating badge
 

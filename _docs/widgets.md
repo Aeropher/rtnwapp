@@ -41,8 +41,6 @@ After installing an update that adds widgets, open RightNow once before you use 
 
 **Streaks.** Your repeating tasks, with a square for each of the last 7 days (14 if you make it wide), filled on the days you did them. The number at the end is the current streak.
 
-**Tidy up.** How many tasks haven't been touched for a month.
-
 Tapping anywhere else on a widget opens Today.
 
 ## Ticking tasks off from a widget
