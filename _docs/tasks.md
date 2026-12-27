@@ -2,7 +2,7 @@
 title: "Tasks"
 summary: "Add, edit, complete, move and delete tasks and reminders, including the shortcuts quick-add understands."
 order: 1
-last_reviewed: 2026-12-26
+last_reviewed: 2026-12-27
 ---
 
 ## Your first task
@@ -125,9 +125,16 @@ Each card says why it's there: you wanted to do it yesterday, it has carried ove
 
 Once you've said a time or title is right, Task Tidy doesn't ask about it again.
 
+**Refine** also has two smaller piles to start with:
+
+- **One tag:** under **Task Tidy** is a row of your tags with how many tasks each has to tidy, such as **Home 4**. Tap one to go through just those.
+- **Old tasks:** everything in your Inbox nobody has touched for a month, oldest first. This is the only way tasks already in Someday come up. For those, the green button is **Keep it**, and they won't come up again for another month.
+
 If all you want is to carry yesterday's tasks over, tap **Add to today** on the same card (with several, it shows how many, such as **Add 3 to today**). The cross hides the card until tomorrow.
 
 ## Find duplicates
+
+If you type a task that looks like one you already have, **Already on your list** appears above the box with its name. Tap it to open that task, or carry on and add yours anyway.
 
 When two of your open tasks look like the same thing, **Duplicate Finder** appears under the **Refine** button in the Inbox's toolbar. It compares names and descriptions, and allows for typos and different wording, so **Book dentist** and **Call the dentist** are a match.
 
