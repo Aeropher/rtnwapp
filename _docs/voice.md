@@ -2,7 +2,7 @@
 title: "Add tasks by voice"
 summary: "Say \"Hey Google, add buy milk to my tasks\" from your phone, your car or a Google speaker, and it turns up in RightNow."
 order: 6
-last_reviewed: 2026-11-08
+last_reviewed: 2026-12-27
 ---
 
 RightNow picks up anything you add to Google Tasks, so you can add a task with Google Assistant or Gemini without opening the app. It works anywhere they do: on your phone, in the car with Android Auto, and on Google speakers. It's a premium feature.
@@ -19,7 +19,7 @@ You only need to connect once. It covers every device you use RightNow on, inclu
 
 Say "Hey Google, add buy milk to my tasks", or anything else that puts an item in your Google Tasks list.
 
-Within a few minutes it moves into RightNow, and it's there straight away the next time you open the app. Without a date it goes to your **Inbox**. With a date ("add call the garage to my tasks for Friday") it's scheduled for that day. It starts with 30 minutes and low priority, which you can change.
+Within a few minutes it moves into RightNow, and it's there straight away the next time you open the app. Without a date it goes to your **Inbox**. With a date ("add call the garage to my tasks for Friday") it's scheduled for that day. It starts with 30 minutes and low priority, which you can change. If you say more than 200 characters, the rest goes into the description.
 
 Once it's in RightNow, it's removed from Google Tasks, so it isn't in two places.
 

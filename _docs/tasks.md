@@ -15,6 +15,8 @@ On Today, the task at the top of your list, the one to focus on now, has a soft 
 
 There's an add bar at the bottom of **Today** ("Add a task for today…") and **Inbox** ("Add a task to your inbox…"). Type the title and press Enter.
 
+A title can be up to 200 characters. If you dictate or paste something longer, the rest goes into the description.
+
 As soon as you start typing, a row of options opens under the bar:
 
 - **Where it goes:** Inbox, Today, Tomorrow, or a date if you typed one
