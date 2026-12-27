@@ -66,7 +66,9 @@ Swipe right and tap **Complete**. To undo, tap **UNDO** on the snackbar, or swip
 
 ### In focus mode
 
-On Today, tap a task to expand it, then tap **Focus**. The screen turns a calm violet so you know you're focusing. A column down the left fills up gently, like water rising, over the time you estimated, moving on once a minute, and your subtasks sit beside it. Under the task's title is the time you've spent, such as `7m of 20m`. If you keep going past the estimate, the column stays full and the line shows the extra time instead, such as `20m estimate + 3m`. When the column fills, an **Over estimate** label appears beside the task's other details and fades gently in and out, and the column pulses a few times, then splits into three parts: tap **+30** at the top, **+15** in the middle or **+5** at the bottom to add that many minutes to your estimate, and the water drops back down and the label goes away. RightNow never changes the estimate for you, so you can see how long things took against what you expected.
+On Today, tap a task to expand it, then tap **Focus**. The screen turns a calm violet so you know you're focusing. A column down the left fills up gently, like water rising, over the time you estimated, and your subtasks sit beside it. Under the task's title is the time you've spent, such as `7m of 20m`. If you keep going past the estimate, the column stays full and the line shows the extra time instead, such as `20m estimate + 3m`. When the column fills, an **Over estimate** label appears beside the task's other details and fades gently in and out, and the column pulses a few times, then splits into three parts: tap **+30** at the top, **+15** in the middle or **+5** at the bottom to add that many minutes to your estimate, and the water drops back down and the label goes away. RightNow never changes the estimate for you, so you can see how long things took against what you expected.
+
+Now and then a drip falls down the column. On special days it changes shape: a snowflake in winter, a heart on Valentine's Day, an egg at Easter, a sunflower at the summer solstice, a pumpkin at Halloween, and others through the year. South of the equator the seasons swap round, so sunflowers come in December. RightNow works that out from your timezone, not your location. If you'd rather it stayed the same, turn off **Seasonal Animations** in Appearance settings.
 
 To take a short break, tap the pause button at the bottom, and tap it again to carry on. To stop for a while, tap the back arrow. The time you've spent is kept, and the timer carries on from there next time you tap **Focus** on that task.
 
@@ -74,9 +76,10 @@ When you've finished, tap **Complete task** at the bottom of the screen. RightNo
 
 If the rest of Today no longer fits in the time you have left, an **Adapt your day** box lists the tasks that won't fit, all ticked. Untick any you want to keep today, then tap **Move to tomorrow**. Tasks set to **Now** priority and repeating tasks are never listed; you decide about those yourself.
 
-Below that is the next task on Today, in the same order as your list:
+Below that is **Up next**: the next task on Today, in the same order as your list. If that isn't the one to do now, the others are under **Or pick another**.
 
-- Tap the task, or **Focus**, to go straight into focus mode on it.
+- Tap a task to go straight into focus mode on it.
+- Tap **Show more** to see the rest of a long list. The button says how many there are, such as **Show 4 more**.
 - Tap **Take a break** to go back to Today.
 
 If there's nothing left on Today, you'll see **Back to Today** instead.
